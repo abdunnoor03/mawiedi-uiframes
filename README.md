@@ -73,13 +73,3 @@ In addition to the screens, we have included visual aids in each folder to help 
 
 - **User Flow (`*-User-Flow.png`):** Illustrates the navigational paths and interactions for that specific actor.
 - **UI Tree (`*-UI-Tree.png`):** Maps out the hierarchy of UI components and screens.
-
----
-
-If you'd like, I can:
-
-- Add a short CONTRIBUTING section or usage examples
-- Create skeleton routes or example screens inside each `*Frames` folder
-- Generate JSON schema for user roles and appointment objects
-
-Tell me which follow-up you'd like next.
